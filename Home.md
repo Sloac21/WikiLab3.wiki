@@ -20,13 +20,13 @@ Una vez analizados los pendientes y estudiado los pasos a seguir, el grupo hizo 
 
 ### 2.2 Sala de Redes
 
-Primeramente, se realizará un repaso de el cableado estructurado que ya se tenía preparado del laboratorio realizado anteriormente en el curso. Este cableado estructurado fue bastante sencillo de realizar, ya que inicialmente se hizo una conexión desde las PCs (Entrada FastEthernet) hasta cada montura de pared (Jack 3) y luego una conexión desde el “PunchDown 3” de la montura de pared hasta cualquiera de los PunchDown del Patch Panel B encontrado en el Rack 1, dentro del closet de cableado principal (ambas conexiones hechas con cable de cobre). Cabe resaltar que se buscó que las conexiones con los PunchDown del Patch Panel B siguieran una lógica o una secuencia para efectos de orden en el cableado, en este caso el numero de montura de pared "m" corresponde al numero de PunchDown "m" (numerado de derecha a izquierda empezando por 0 en el PatchPannel), en otras palabras, la montura numero 0 se conecta con el PunchDown numero 0 y así sucesivamente. Finalmente, se realizo la interconexión entre racks utilizando los Patch Pannels de interconexión 1, 2, 3 y 4 (Correspondientes con el numero de rack). Para realizar la interconexión se realizaron conexiones en grupos de 8 PunchDowns siguiendo la Tabla 1.
+En primer lugar, se realizará un repaso y revisión del cableado estructurado que se tenía preparado de anteriores laboratorios. A comparación de anteriores laboratorios, este cableado estructurado fue bastante sencillo de realizar, dado que inicialmente se hizo una conexión desde las PCs(entradas FastEthernet) hasta cada montura de pared(Jack 3). Luego se realizó una conexión desde el "PunchDown 3" de la montura de pared hasta cualquiera de los PuchDown del Patch Panel B, que se encontraba en el Rack 1, dentro del closet de cableado principal(ambas conexiones hechas con cable de cobre). Cabe destacar que se realizó un trabajo preciso donde se buscaba que las conexiones con los PunchDOwn del Patch Panel B siguieran una lógica o secuencia para efectos de orden en el cableado. Obteniendo así que el número de montura de pared "m" correspondiera al número de PunchDown "m" numerándolos de derecha a izquierda por o en el PachPanel, así pues, la montura #0 se conecta con el PunchDown #0 y así consecutivamente. Finalmente, se realizó la interconexión entre racks por medio de los Patch Panels de interconexión 1, 2, 3 y 4 que corresponden al número del rack. Para ilustrar las conexiones a partir de grupos de 8 PuchDowns se realizó la siguiente tabla (Tabla 1).
 
 ![Tabla 1 ](https://github.com/mnuP/WikiLab2/blob/main/Tabla%20distribucion%20patchpannels%20de%20interconexion.png)
 > Tabla 1 - Disposición PunchDowns de PachPannels de Interconexión.
 
 
-Finalmente, se organizaron todos los cables que iban desde la sala de redes hasta la sala de cableado obteniendo la Imagen 1.
+Por último, pero no menos importante, se organizaron todos los cables que iban desde la sala de redes hasta la sala de cableado, como se muestra en la siguiente Imagen 2.
 
 ![Image1](https://github.com/mnuP/WikiLab2/blob/main/SaladeRedesIMG.png)
 > Imagen 2 - Sala de Redes.
@@ -34,7 +34,11 @@ Finalmente, se organizaron todos los cables que iban desde la sala de redes hast
 
 ### 2.3 Topología
 
-Para la construcción de la topología en la sala de redes se siguió el diagrama brindado en la documentación del laboratorio [1], este paso es sumamente rápido y fácil ya que se contaba con la Sala de Redes previamente mencionada en el numeral 2.2 ya terminada, sin embargo debido a un error de escritura presentado en el diagrama se le tuvo que realizar una pequeña modificación cambiando los puertos de conexión. Mas específicamente el error consistía en que todos los puertos a excepción del puerto fa0/1 del router tenían un error en el numero, por lo tanto se reemplazo el numero erróneo "2" con el correcto "0" pasando de, por ejemplo, fa2/14 a fa0/14 (un puerto que si existe en el switch). 
+Para armar la topología en la sala de redes se hizo uso del diagrama brindado en la documentación del laboratorio [1]. Lo cual, facilito totalmente el proceso, dado que ya se contaba con la sala de redes previamente mencionada en el numeral 2.2. No obstante, cabe aclarar que en este laboratorio el administrador de red no solo nos pidió armar la topología, sino a su vez, proponer una división de las redes para las subredes presentadas y/o necesarias para la topología de red. Donde era necesario tener en cuenta que se estaría trabajando con 5 VLAN (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa). Donde las VLAN 35,20 y 50 requerían 950 clientes cada una y las VLAN 99 y 55 requerían 254 clientes cada una. Para lograr con éxito el subneteo se realizó el siguiente subneteo (Imagen 3).
+
+![Image 3](https://github.com/Sloac21/WikiLab3/blob/5cc061e5641a74fb9dcea80e8e006bf1ee99198b/Imagen%203%20Redes.jpg)
+> Imagen 3 - Subneteo.
+ 
 
 ***
 
@@ -42,51 +46,49 @@ Para la construcción de la topología en la sala de redes se siguió el diagram
 
 ### 3.1 Configuración básica
 
-La configuración básica de los dispositivos comienza por la asignación de Direcciones IP, Mascaras de subred y puertas de enlace a los distintos PCs siguiendo la tabla de direccionamiento red LAN[1]. Además, se realiza su debida verificación utilizando el comando "ipconfig /all" y comparando la asignación realizada con los valores dados en la tabla[1].
+Los primeros pasos para configuración básica de los dispositivos comienza por la asignación de las Direcciones IP, las Máscaras de subred y las puertas de enlace a los distintos Pcs siguiendo la tabla de direccionamiento red LAN[1]. Además, se realizó su debida verificación utilizando el comando "ipconfig /all" y comparando la asignación realizada con los valores en la tabla[1].
 
-![Image2](https://github.com/mnuP/WikiLab2/blob/main/ipconfigp1.png)
-> Imagen 3 - Verificación direccionamiento PC1.
+![Imagen 4](https://github.com/Sloac21/WikiLab3/blob/919be6dbe48878ac230bca0f3b135a70f6d57b50/Imagen%204%20Redes.png)
+> Imagen 4 - Verificación direccionamiento PC1.
 
 
-Seguidamente se realizo el proceso de configuración básica de los Switches y Routers que consiste en básicamente asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del día. En este caso, y en la configuración avanzada, siempre utilizando al terminar el comando "copy running-config startup-config" para guardar los cambios[2].
+Posteriormente, se realizó el proceso de configuración básica de los Switches y Routers, que consiste en los siguientes paso: asignar el nombre, las claves de la consola, vty y el modo privilegiado y el mensaje del día. En este caso, y en la configuración avanzada, se utilizó el comando "copy running-config startup-config" para guardar los cambios[2] siempre que se terminara una configuración.
 
 ### 3.2 Configuración avanzada y creación de VLANs
 
-Para la configuración avanzada se utilizaron la serie de pasos indicada en la lectura recomendada Swich Config[2]. Básicamente, consistió en la configuración de los puertos asignando modo de acceso o modo troncal a cada puerto (según la distribución indicada en la tabla de asignaciones de VLANs[1]) utilizando los comandos "switchport mode access", "switchport mode trunck". 
+Para lograr la configuración avanzada se utilizó una serie de pasos indicados en la lectura recomendada Switch Config[2]. En esencia, consistía en la configuración de los puertos asignados de modo de acceso o mayormente conocidos como el modo troncal a cada puerto; todo esto a partir de la distribución indicada en la tabla de asignaciones de VLAN[1]. Por medio de los comandos "switchport mode access", "switchport mode trunck". 
 
-Seguidamente se realizo la creación de las diferentes VLANs y la asignación de sus respectivos nombres (VLAN 30: Tecnología, VLAN 15: Makteting, VLAN 10: Tesorería) utilizando el comando "name _nombre_". Finalmente, se realizo la asignación de puertos a cada una de las VLANs (nuevamente siguiendo la tabla de asignaciones), el proceso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar con cada una de las VLANs. Cabe recalcar que para la asignación de los puertos a la VLAN de gestión (en este caso VLAN 99) se utiliza además del ya mencionado "swichtport mode trunk" el "switchport trunk native VLAN 99". Finalmente, se realiza la configuración de la interfaz de gestión asignándole a la VLAN 99 la dirección IP y mascara de subred indicada en la tabla de direccionamiento[1].
+Seguidamente, se realizó la creación de las diferentes VLAN y la asignación de sus respectivos nombres (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa) por medio del comando "name _nombre_". Por último, se asignaron los puertos a cada una de las VLAN (siguiendo nuevamente la tabla de asignaciones), el paso a paso consiste en ingresar a la interface (puertos) utilizando el comando "interface range fa0/#-#" para luego asignar esa serie de puertos a la VLAN requerida utilizando el comando "switchport access VLAN #", este proceso se debe realizar para cada una de las VLANs. Cabe resaltar, que para lograr la asignación de los puertos a la VLAN de gestión(VLAN 99) se realiza, además de los pasos anteriormente mencionados, los comandos "swichtport mode trunk" el "switchport trunk native VLAN 99". Para así finalizar con la configuración de la interfaz de gestión donde se le asigna a la VLAN 99, la dirección Ip y las máscaras de subred que se encuentran indicadas en la tabla de direccionamiento[1].
 
-Para realizar la verificación de la configuración avanzada y la creación de las VLANs podemos utilizar diversos comandos. En este caso, para verificar la asignación de puertos y creación de VLANs utilizaremos "show vlan brief" (Imagen 4) y para la asignación de IP y mascara de subred utilizaremos "show running-config" (Imagen 5). Cabe recalcar que utilizando el comando "show running-config" también podemos verificar la asignación de puertos, sin embargo "show vlan brief" nos brinda un resumen mucho mas organizado[3]. 
+Una vez acabado el procedimiento mencionado antes, para verificar la configuración y creación de las VLAN se pueden utilizar diversos comandos. Para este caso, utilizaremos el comando "show vlan brief" (Imagen 5) y "show running-config" (Imagen 6) para verificar la asignación de puertos y la correcta creación de las VLANs, al igual, que la asignación de Ip's y mascaras de subred respectivamente. Cabe resaltar que utilizando el comando "show running-config" es otra forma de verificar la asignación de puertos pero no tan resumida y organizado como "show vlan brief"[3].
 
+![Imagen 5](https://github.com/Sloac21/WikiLab3/blob/12936cdd43fb6949d150d4b09232b09d17380424/Imagen%205%20Redes.png)
+> Imagen 5 - Verificación VLANs switch.
 
-![Image4](https://github.com/mnuP/WikiLab2/blob/main/show_vlan_brief.png)
-> Imagen 4 - Verificación VLANs switch.
+![Imagen 6](https://github.com/Sloac21/WikiLab3/blob/12936cdd43fb6949d150d4b09232b09d17380424/Imagen%206%20Redes.png)
+> Imagen 6 - Verificación direccionamiento Switch.
 
-![Image5](https://github.com/mnuP/WikiLab2/blob/main/show_running_config.png)
-> Imagen 5 - Verificación direccionamiento Switch.
+Por último, la configuración del router. Para esta, se utilizó de igual forma los pasos dados en la lectura recomendada "Switch-Basic configuration" en la cual se nos hace mención de los siguientes pasos: crear y configurar las sub interfaces para las diferentes VLAN que ser configurado previamente en los switches, lo que se logró accediendo a la sub-interfaz utilizando el comando "interface fa0/0.#". Luego se ejecuta el comando "encapsulation dot1q #" (en la Vlan de gestión 99 podremos native al final) y para terminar se asignara la dirección ip y mascara de subred con el siguiente comando "ip address #.#.#.#  #.#.#.#", donde en este caso será la puerta de enlace para los dispositivos de cada Vlan.
 
-
-Finalmente, la configuración realizada para el router. Para esta, también se hizo uso de los pasos dados en la lectura recomendada "Switch - Basic configuration" los cuales consisten en crear y configurar las subinterfaces para las diferentes VLANs que se han configurado previamente en los switches, para ello basta con acceder a la sub-interfaz utilizando el comando "interface fa0/0.#", ejecutar el comando "encapsulation dot1q #" (es importante recalcar que para la vlan de gestión "99" usaremos "native" al final del comando) y asignar la dirección IP y mascara de subred con el comando "ip address #.#.#.#  #.#.#.#" (en este caso esa será la puerta de enlace para los dispositivos de cada VLAN). 
-
-Para este paso también podemos hacer una verificación para validar y corroborar que los datos fueron asignados correctamente. Para esto, vasta con utilizar el comando "show runnin-config" obteniendo la Imagen 6, en la cual se puede observar que todo fue asignado correctamente.
+Para verificar, solo es necesario utilizar el comando "show runnin-config" como se muestra en la Imagen 7 donde se puede observar que fue asignado de manera correcta.
 
 
-![Image6](https://github.com/mnuP/WikiLab2/blob/main/show_runnning_router.png)
-> Imagen 6 - Verificación Sub-Interfaces Router.
+![Imagen 7](https://github.com/Sloac21/WikiLab3/blob/8f706d95a2c449800effe802d6848c669ad251f8/Imagen%207%20Redes.png)
+> Imagen 7 - Verificación Sub-Interfaces Router.
 
 
 ### 3.4 Verificación General 
 
-Para realizar la verificación final del funcionamiento general de la red LAN se realizaron pruebas de conectividad entre PCs de la misma VLAN (Imagen 7), PCs de distintas VLAN (Imagen 8) y de PCs con su puerta de enlace (Imagen 9). Para esto se utilizo el comando "ping", a continuación se muestran algunas de las pruebas exitosas al usar este comando.
+Para poder verificar de manera final el funcionamiento general de la red LAN se realizaron pruebas de conectividad entre PCs de la misma VLAN (Imagen 8), PCs de distintas VLAN (Imagen 9) y de PCs con su puerta de enlace (Imagen 10). Para esto se utilizo el comando "ping", a continuación se muestran algunas de las pruebas exitosas al usar este comando.
 
-![Image7](https://github.com/mnuP/WikiLab2/blob/main/PingMVLAN.png)
-> Imagen 7 - Ping PC1 a PC4 (Misma VLAN).
+![Imagen 8](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%208%20Redes.png)
+> Imagen 8- Ping PC3 a PC7 (Misma VLAN).
 
-![Image8](https://github.com/mnuP/WikiLab2/blob/main/PingDVLAN.png)
-> Imagen 8 - Ping PC1 a PC5 (Distinta VLAN).
+![Imagen 9](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%209%20Redes.png)
+> Imagen 9 - Ping PC3 a PC5 (Distinta VLAN).
 
-![Image9](https://github.com/mnuP/WikiLab2/blob/main/PingDG.png)
-> Imagen 9 - Ping PC1 a Puerta de Enlace.
+![Imagen 10](https://github.com/Sloac21/WikiLab3/blob/97abb7a1779a7fa2a7233e58bc07ca696ee85097/Imagen%2010%20Redes.png)
+> Imagen 10 - Ping PC0 a Puerta de Enlace.
 
 ***
 ## 4. Respuesta a las preguntas y Protocolos Identificados
@@ -154,4 +156,3 @@ A partir de realizar, a pesar de los problemas, exitosamente el montaje de la re
 [2] J. M. Aranda, "Lecture#3", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
 
 [3] "Cisco Packet Tracer - Skills for All". skillsforall. https://skillsforall.com/learningcollections/cisco-packet-tracer (accedido el 3 de abril de 2023).
-
