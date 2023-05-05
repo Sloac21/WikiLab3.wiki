@@ -102,13 +102,13 @@ Las respuestas a la preguntas que aparecen en el documento guía han sido respon
 - Se utilizo el comando "show vlan brief" (Imagen 5).
 
 Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? 
-- Se utilizo el comando "Ping" (Imagen 7).
+- Se utilizo el comando "Ping" (Imagen 8).
 
 ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? 
-- Si tienen conectividad (Imagen 9). Esto, ya que se logro configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2).
+- Si tienen conectividad (Imagen 10). Esto, ya que se logro configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2).
 
 ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué?
-- Si tienen conectividad (Imagen 8). Esto, ya que se logró configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2). Además, también es un signo de que se asignaron exitosamente las direcciones IP de cada dispositivo según la tabla de direccionamiento. 
+- Si tienen conectividad (Imagen 9). Esto, ya que se logró configurar exitosamente tanto la puerta de enlace como las VLANs en los Switches junto a sus puertos troncales y de acceso (numeral 3.2). Además, también es un signo de que se asignaron exitosamente las direcciones IP de cada dispositivo según la tabla de direccionamiento. 
 
 Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debe utilizar? ¿Cuál  Switch  fue asignado como puenteraíz?¿Por qué?
 - Para verificar la información del protocolo STP utilizamos el comando "show spanning-tree" en el switch 1. Con la información dada a partir de ejecutar el comando, podemos saber que el switch 1 fue asignado como puente raíz ya que hay un mensaje explicito que lo afirma (Imagen 10). Esto debido al análisis de 2 ítems o características, las cuales son la prioridad y MAC address buscando el valor mas bajo.
