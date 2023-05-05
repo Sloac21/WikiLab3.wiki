@@ -122,10 +122,10 @@ Verifique que sea posible hacer Telnet desde un PC a los demás switches y al ro
 ![Imagen 12](https://github.com/Sloac21/WikiLab3/blob/35bf35c655bcf51bc9e1df4f16e1a07c0b671d29/Imagen%2012%20Redes.png)
 > Imagen 12 - Telnet desde PC0 hacia Sw1.
 
-Finalmente, se utilizo la herramienta de simulación (Imagen 12) para analizar y ver de una manera mas detallada los protocolos al momento de generar trafico. En este caso centrándonos en los protocolos STP y ARP. 
+Finalmente, se utilizo la herramienta de simulación (Imagen 13) para analizar y ver de una manera mas detallada los protocolos al momento de generar trafico. En este caso centrándonos en los protocolos STP y ARP. 
 
-![Image12](https://github.com/mnuP/WikiLab2/blob/main/trafico.png)
-> Imagen 12 - Herramienta de simulación.
+![Imagen 13](https://github.com/Sloac21/WikiLab3/blob/6d49a5ddeaa86b70e508d3d59f29f490bd20ef31/Imagen%2013%20Redes.png)
+> Imagen 13 - Herramienta de simulación.
 
 El protocolo STP fue configurado para evitar los bucles en la red, este protocolo lo podemos ver activo al momento de ejecutar, por ejemplo, el comando ping desde alguno de los dispositivos asegurando de esta forma un trafico ideal de la información y los datos. Por otro lado el protocolo ARP también lo logramos ver presente al momento de intentar mandar un mensaje, mas específicamente en este ejemplo el router realiza el protocolo ARP para solicitar la dirección física del dispositivo al cual le quiere enviar el mensaje. Esto se puede ver claramente en la Imagen 13 en donde se construye y se envía una petición por el puerto fa0/1 del R1.
 
