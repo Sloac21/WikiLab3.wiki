@@ -143,6 +143,8 @@ El protocolo STP fue configurado para evitar los bucles en la red, este protocol
 En síntesis, el exitoso montaje y simulación de la sala de red LAN fue clave para poder dar respuesta a las preguntas planteadas dentro del laboratorio así como las planteadas por el grupo de trabajo a medida que iban surgiendo mientras se realizaba el laboratorio. También es importante resaltar que se pudo realizar de manera correcta el subneteo necesario para el laboratorio, siendo este el mas efectivo posible, ya que se dejó un gran espacio para que en el futuro se pueda dar soporte a nuevas Vlans producto del crecimiento del numero de departamentos. Aun presentando retos en el planteamiento de este, fue posible salir adelante y se pudo ejecutar dicho subneteo sin problemas mayores. Además, gracias a las anteriores prácticas de laboratorio y los conocimientos adquiridos a lo largo del curso, los pasos del laboratorio se pudieron realizar sin complicaciones y se presentó una correcta topología de red, incluyendo las divisiones de subred (Vlan´s) requeridas, así como la configuración y verificación de los dispositivos involucrados.
 
 ***
+
+***
 ## 7. Referencias
 
 [1] J. M. Aranda, "Simulación red LAN", 2023, Práctica de Laboratorio No. 2 Configuración y simulación de Red LAN, Chía, Colombia.
