@@ -96,10 +96,10 @@ Para poder verificar de manera final el funcionamiento general de la red LAN se 
 Las respuestas a la preguntas que aparecen en el documento guía han sido respondidas y documentadas a lo largo de esta WIKI. Sin embargo, esta sección busca sintetizar de forma organizada las respuestas a estas preguntas.
 
 ¿Qué comando TCP/IP debe utilizar (Para verificar la asignación de direcciones IP en cada una de las interfaces NIC de los PCs)? 
-- Para ello se utilizo el comando "ipconfig /all" (Imagen 3).
+- Para ello se utilizo el comando "ipconfig /all" (Imagen 4).
 
 ¿Qué  comando  CISCO  debe utilizar (Verifique  que  se  hayan  creado  y  configurado  correctamente  las  VLANs)? 
-- Se utilizo el comando "show vlan brief" (Imagen 4).
+- Se utilizo el comando "show vlan brief" (Imagen 5).
 
 Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? 
 - Se utilizo el comando "Ping" (Imagen 7).
