@@ -113,8 +113,8 @@ Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿
 Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debe utilizar? ¿Cuál  Switch  fue asignado como puenteraíz?¿Por qué?
 - Para verificar la información del protocolo STP utilizamos el comando "show spanning-tree" en el switch 1. Con la información dada a partir de ejecutar el comando, podemos saber que el switch 1 fue asignado como puente raíz ya que hay un mensaje explicito que lo afirma (Imagen 10). Esto debido al análisis de 2 ítems o características, las cuales son la prioridad y MAC address buscando el valor mas bajo.
 
-![Image10](https://github.com/mnuP/WikiLab2/blob/main/showSTP.png)
-> Imagen 10 - Comando show spanning-tree SW1.
+![Imagen 11](https://github.com/Sloac21/WikiLab3/blob/b7dc2d59e29ea4f71fdaf880311a7c6f26cbf8ac/Imagen%2011%20Redes.png)
+> Imagen 11 - Comando show spanning-tree SW1.
 
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 - Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 11).
