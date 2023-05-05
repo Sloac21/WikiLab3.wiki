@@ -117,7 +117,7 @@ Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  
 > Imagen 11 - Comando show spanning-tree SW1.
 
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-- Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 11).
+- Para acceder a telnet se usara el comando "telnet _ip address_" de esta forma podremos acceder y configurar un router o switch remotamente (Imagen 12).
 
 ![Imagen 12](https://github.com/Sloac21/WikiLab3/blob/35bf35c655bcf51bc9e1df4f16e1a07c0b671d29/Imagen%2012%20Redes.png)
 > Imagen 12 - Telnet desde PC0 hacia Sw1.
