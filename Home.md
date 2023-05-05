@@ -14,7 +14,7 @@ Para este laboratorio, se le asignó al grupo de trabajo realizar de manera exit
 
 Una vez analizados los pendientes y estudiado los pasos a seguir, el grupo hizo uso de la herramienta Cisco Packet Tracer para visualizar la sala de redes, y poder trazar la ruta de trabajo dentro de Packer Tracer para realizar el laboratorio. El primer paso consistió en identificar y organizar los dispositivos necesarios para el desarrollo de la topología. A los elementos de red utilizados se les clasificarán en dos grandes categorías/clasificaciones. La primera, según la capa a la que pertenecen(se hablara principalmente de capa 2 y 3) ó según si son dispositivos intermedios o terminales. En términos de dispositivos terminales, usaremos doce PC's enumerados de 0 al 11 los cuales serán la fuente o destino de los mensajes y datos. Por otro lado, en términos de dispositivos intermedios usaremos 4 switches y un router, modelos Switch CISCO Serie 2960 y Router Cisco 2811 respectivamente, siendo estos los dispositivos que se encargaran de permitir la comunicación y el intercambio de información. En la siguiente imagen (Imagen 1) los dispositivos terminales (o hosts) se identifican con un circulo de color rojo y los intermedios con un circulo de color azul.
 
-![Image1v](https://github.com/Sloac21/WikiLab3/blob/5436c335c8cdc6b54a911f977b87df90d8187ebf/Imagen%201%20Redes.png)
+![Image1v](https://github.com/Sloac21/WikiLab3/blob/49795e56c624501edffc074815a5bb82b5f778b5/image_2023-05-04_203121254.png)
 > Imagen 1 - Elementos de Red.
 
 
