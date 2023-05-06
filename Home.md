@@ -152,3 +152,6 @@ En síntesis, el exitoso montaje y simulación de la sala de red LAN fue clave p
 [2] J. M. Aranda, "Lecture#3", Cisco Switch - Basic configuration. Slides, Chía, Colombia, Content Library.
 
 [3] "Cisco Packet Tracer - Skills for All". skillsforall. https://skillsforall.com/learningcollections/cisco-packet-tracer (accedido el 3 de abril de 2023).
+
+[4] Proceso subneteo
+https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Imagen%203%20Redes.jpg
