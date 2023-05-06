@@ -34,10 +34,10 @@ Por último, pero no menos importante, se organizaron todos los cables que iban 
 
 ### 2.3 Topología
 
-Para armar la topología en la sala de redes se hizo uso del diagrama brindado en la documentación del laboratorio [1]. Lo cual, facilitó totalmente el proceso, dado que ya se contaba con la sala de redes previamente mencionada en el numeral 2.2. No obstante, cabe aclarar que en este laboratorio el administrador de red no solo nos pidió armar la topología, sino a su vez, proponer una división de las redes para las subredes presentadas y/o necesarias para la topología de red. Donde era necesario tener en cuenta que se estaría trabajando con 5 VLAN (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa). Donde las VLAN 35,20 y 50 requerían 950 clientes cada una y las VLAN 99 y 55 requerían 254 clientes cada una. Para lograr con éxito el subneteo se realizó el siguiente proceso (Imagen 3).
+Para armar la topología en la sala de redes se hizo uso del diagrama brindado en la documentación del laboratorio [1]. Lo cual, facilitó totalmente el proceso, dado que ya se contaba con la sala de redes previamente mencionada en el numeral 2.2. No obstante, cabe aclarar que en este laboratorio el administrador de red no solo nos pidió armar la topología, sino a su vez, proponer una división de las redes para las subredes presentadas y/o necesarias para la topología de red. Donde era necesario tener en cuenta que se estaría trabajando con 5 VLAN (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa). Donde las VLAN 35,20 y 50 requerían 950 clientes cada una y las VLAN 99 y 55 requerían 254 clientes cada una.
 
-![Image 3](https://github.com/Sloac21/WikiLab3/blob/5cc061e5641a74fb9dcea80e8e006bf1ee99198b/Imagen%203%20Redes.jpg)
-> Imagen 3 - Subneteo.
+![Image 3](https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Tabla%20Direccionamiento.jpg)
+> Imagen 3 - Direccionamiento.
  
 
 ***
