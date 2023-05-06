@@ -4,7 +4,7 @@
 
 ## 1. Introducción
 
-Para este laboratorio, se le asignó al grupo de trabajo realizar de manera exitosa la configuración y simulación de una red LAN implementando una topología dada, utilizando un cableado estructurado. Para el desarrollo del laboratorio, se trabajó en un archivo de Cisco Packet Tracer donde anteriormente se había realizado una actividad para la creación de una sala de redes simulada con su cableado estructurado. Para lograr de manera satisfactoria el laboratorio, el grupo identificó, junto con el documento presentado por el profesor, los pasos a seguir dentro de la sala de redes para obtener el resultado deseado.
+Para este laboratorio, se le asignó al grupo de trabajo realizar de manera exitosa la configuración y simulación de una red LAN implementando una topología y un proceso de subneteo realizado previamente segun los requerimientos presentados por el cliente, todo esto utilizando un cableado estructurado. Para el desarrollo del laboratorio, se trabajó en un archivo de Cisco Packet Tracer donde anteriormente se había realizado una actividad para la creación de una sala de redes simulada con su cableado estructurado. Para lograr de manera satisfactoria el laboratorio, el grupo identificó, junto con el documento presentado por el profesor, los pasos a seguir dentro de la sala de redes para obtener el resultado deseado.
 
 
 ***
