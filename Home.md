@@ -48,7 +48,7 @@ Para realizar el subneteo había muchos caminos y rutas posibles para lograrlo. 
 
 ### 3.1 Configuración básica
 
-Los primeros pasos para configuración básica de los dispositivos comienza por la asignación de las Direcciones IP, las Máscaras de subred y las puertas de enlace a los distintos Pc's siguiendo la tabla de direccionamiento red LAN[1]. Además, se realizó su debida verificación utilizando el comando "ipconfig /all" y comparando la asignación realizada con los valores en la tabla[1].
+Los primeros pasos para configuración básica de los dispositivos comienza por la asignación de las Direcciones IP, las Máscaras de subred y las puertas de enlace a los distintos Pc's siguiendo la tabla de direccionamiento [4]. Además, se realizó su debida verificación utilizando el comando "ipconfig /all" y comparando la asignación realizada con los valores en la tabla[1].
 
 ![Imagen 4](https://github.com/Sloac21/WikiLab3/blob/919be6dbe48878ac230bca0f3b135a70f6d57b50/Imagen%204%20Redes.png)
 > Imagen 4 - Verificación direccionamiento PC1.
