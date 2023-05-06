@@ -34,12 +34,14 @@ Por último, pero no menos importante, se organizaron todos los cables que iban 
 
 ### 2.3 Topología
 
-Para armar la topología en la sala de redes se hizo uso del diagrama brindado en la documentación del laboratorio [1]. Lo cual, facilitó totalmente el proceso, dado que ya se contaba con la sala de redes previamente mencionada en el numeral 2.2. No obstante, cabe aclarar que en este laboratorio el administrador de red no solo nos pidió armar la topología, sino a su vez, proponer una división de las redes para las subredes presentadas y/o necesarias para la topología de red. Donde era necesario tener en cuenta que se estaría trabajando con 5 VLAN (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa). Donde las VLAN 35,20 y 50 requerían 950 clientes cada una y las VLAN 99 y 55 requerían 254 clientes cada una.
+Para armar la topología en la sala de redes se hizo uso del diagrama brindado en la documentación del laboratorio [1]. Lo cual, facilitó totalmente el proceso, dado que ya se contaba con la sala de redes previamente mencionada en el numeral 2.2. No obstante, cabe aclarar que en este laboratorio el administrador de red no solo nos pidió armar la topología, sino a su vez, proponer una división de las redes para las subredes presentadas y/o necesarias para la topología de red. Donde era necesario tener en cuenta que se estaría trabajando con 5 VLAN (VLAN 20: Estudiantes, VLAN 35: Biblioteca, VLAN 40: Cuerpo docente, VLAN 55: Servicio técnico y VLAN 99: Nativa). Donde las VLAN 35,20 y 50 requerían 950 clientes cada una y las VLAN 99 y 55 requerían 254 clientes cada una. 
 
 ![Image 3](https://github.com/Sloac21/WikiLab3/blob/b052f2f4e96bf86e157b9e5d871896803b726220/Tabla%20Direccionamiento.jpg)
 > Imagen 3 - Direccionamiento.
- 
 
+Para realizar el subneteo había muchos caminos y rutas posibles para lograrlo. Sin embargo, decidimos señirnos lo más exacto posible a los requerimientos, esto con el fin de optimizar el espacio de direccionamiento dado y así pensando a futuro tener un buen espacio a cualquier cambio deseado, tal como el crecimiento de departamentos, es decir más VLANS. El procedimiento que se realizó para lograr esto fue para las tres VLANS de 950 usuarios usamos /22 obteniendo 1022 clientes(host) para asignar. Por otro lado, en las dos VLANS de 254 usamos /24 obteniendo exactamente 254 clientes(host) disponibles para asignar. Al realizar esto, podemos decir que se logró ser lo más exacto posible, previendo cualquier cambio que pueda surgir en el futuro. Otro aspecto a mencionar y resaltar es que las máscaras de subred utilizadas son variables, por lo cual el espacio utilizado está optimizado lo mayormente posible. Con el fin de utilizar de la manera más eficiente el espacio de direccionamiento dado y estar preparados de la mejor manera par futuros imprevistos o cambios  dados en la compañía.
+
+ 
 ***
 
 ## 3. Configuración y Verificación.
